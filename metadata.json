@@ -1,0 +1,8 @@
+{
+  "name": "Remix SpectraCore SDR",
+  "description": "Advanced Software Defined Radio workstation with real-time FFT spectrum, waterfall spectrogram, I/Q constellation, demodulator, and AI RF signal intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
